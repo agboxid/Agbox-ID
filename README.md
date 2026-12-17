@@ -1,13 +1,14 @@
 # Agbox-ID
-Free Public DNS Server.
+<h3>Free Public DNS Server.</h3>
 
-Anti ads & tracking, No Logging, Super Caching, DNSSEC, 
+<span>Anti ads & tracking, No Logging, Super Caching, DNSSEC. etc</span>
 
-DNS Information :
-IPv4 = 129.225.11.42
-IPv6 = 2603:c02d:8501:2b1a:0:7217:5cc2:fcc6
-DoH = https://dns.agbox.my.id/dns-query
-Dot = tls://dns.agbox.my.id
-Quic = quic://dns.agbox.my.id
+<h5>DNS Information :</h5>
+<ul>
+<li>IPv4 = 129.225.11.42</li>
+<li>IPv6 = 2603:c02d:8501:2b1a:0:7217:5cc2:fcc6</li>
+<li>DoH = https://dns.agbox.my.id/dns-query</li>
+<li>Dot = tls://dns.agbox.my.id</li>
+<li>Quic = quic://dns.agbox.my.id</li>
 
-For more info = https://agbox.my.id/
+<span>For more info = <a href="https://agbox.my.id/" target="_blank">https://agbox.my.id/</a></span>
