@@ -10,5 +10,6 @@
 <li>DoH = https://dns.agbox.my.id/dns-query</li>
 <li>Dot = tls://dns.agbox.my.id</li>
 <li>Quic = quic://dns.agbox.my.id</li>
+</ul>
 
 <span>For more info = <a href="https://agbox.my.id/" target="_blank">https://agbox.my.id/</a></span>
